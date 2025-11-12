@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta ="UTF-8">
+    <title>system of down</title>
+    <link rel="icon" type="image/jpg" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4W1buK4ZZPoeU7ElwiQZprlVH4YYHMNpTE8H85Kc05Q&s=10">
+    <style>  
+        body {
+            margin: 0;
+            font-family: Times New Roman, sans-serif;
+            background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)),
+                        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRRjcAOpOgVs7r3QXkU72aMr5qJYtR6L6qC8TGhplXZQ&s=10') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        h1 { color: DarkBlue text-align: center; }
+        p { font-size: 16px; margin: 16px; padding: 8px; border: 10px solid #ccc; }
+        ul { list-style-type: square; }
+        
+        /* Estilos de pestañas */
+        .tab-container { 
+            display: flex; 
+            border-bottom: 10px solid #ccc; 
+            margin-bottom: 20px; 
+        }
+        .tab { 
+            flex: 1; 
+            padding: 10px; 
+            text-align: center; 
+            cursor: pointer; 
+            font-weight: bold;
+            color: #555; 
+            border-bottom: 4px solid transparent; 
+            transition: 0.3s; 
+        }
+        .tab:hover { 
+            background-color: #f5f5f5; 
+        }
+        .tab.active { 
+            color: DarkRed; 
+            border-bottom: 3px solid darkblue; 
+        }
+        /* Contenido de pestañas */
+        .tab-content { 
+            display: none; 
+            animation: fadeIn 0.5s; 
+        }
+        .tab-content.active { 
+            display: block; 
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Nu metal core </h1>
+    
+    <!-- Sistema de pestañas -->
+    <div class="tab-container">
+        <div class="tab active" onclick="openTab(event, 'tab1')">Página</div>
+        <div class="tab" onclick="openTab(event, 'tab2')">Información</div>
+        <div class="tab" onclick="openTab(event, 'tab3')">Fotos</div>
+        <div class="tab" onclick="openTab(event, 'tab4')">Contacto</div> <!-- Nueva pestaña -->
+    </div>
+
+    <!-- Contenido de las pestañas -->
+    <div id="tab1" class="tab-content active">
+        <p>system of down </p>
+        <p> album</p>
+        <p> songs </p>
+        <ul>
+            <li>miembros</li>
+            <li>Band  </li>
+            <li>año </li>
+ <li>Reddark</li>
+        </ul>
+        <button onclick="alert('¡Gracias por precionar!')">Precionar</button>
+        <a href="https://systemofadown.com/" target="_blank"</a>LINK</a>
+    </div>
+
+    <div id="tab2" class="tab-content">
+        <h2>Información</h2>
+        <p>banda del género nu metal </p>
+    </div>
+    
+    <div id="tab3" class="tab-content">
+        <h2>Fotos</h2>
+        <p>Aquí se mostrarían las fotos subidas.</p>
+    </div>
+
+    <div id="tab4" class="tab-content">
+        <h2>Contacto</h2>
+        <pContacto:</p>
+        <ul>
+            <li>añob:1998</li>
+            <li>sobg:Sugar</li>
+            <li>vocalista:Serk</li>
+        </ul>
+    </div>
+
+    <script>
+        function openTab(evt, tabId) {
+            // Ocultar todos los contenidos
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(c => c.classList.remove('active'));
+            // Quitar "active" de todas las pestañas
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(t => t.classList.remove('active'));
+            // Mostrar el contenido seleccionado
+            document.getElementById(tabId).classList.add('active');
+            // Activar la pestaña clicada
+            evt.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
